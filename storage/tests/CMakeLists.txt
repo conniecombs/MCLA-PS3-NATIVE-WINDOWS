@@ -1,0 +1,28 @@
+cmake_minimum_required(VERSION 3.24)
+if(CMAKE_SOURCE_DIR STREQUAL CMAKE_CURRENT_SOURCE_DIR)
+    project(storage_checks LANGUAGES C CXX)
+    enable_testing()
+    find_package(Python3 3.11 REQUIRED COMPONENTS Interpreter)
+    include(../storage.cmake)
+endif()
+if(NOT WIN32 OR NOT IS_DIRECTORY "${SDK}/runtime")
+    message(FATAL_ERROR "Run on Windows x64 with -DSDK=<pinned ps3recomp checkout>")
+endif()
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_C_STANDARD 17)
+set(CMAKE_MSVC_RUNTIME_LIBRARY MultiThreaded)
+# A generated PPU translation normally supplies this header. For these tests
+# use its SDK equivalent, so the build needs neither a disc nor a lifted game.
+file(WRITE "${CMAKE_CURRENT_BINARY_DIR}/ppu_recomp.h" "#include \"ppu_context.h\"\n")
+add_library(mcla_storage_sdk STATIC "${SDK}/libs/filesystem/cellFs.c"
+            "${SDK}/libs/system/cellSaveData.c" "${SDK}/runtime/syscalls/sys_fs.c")
+add_executable(mcla_storage_tests storage_test.cpp "${SDK}/runtime/ppu/ppu_fs.cpp")
+foreach(t IN ITEMS mcla_storage_sdk mcla_storage_tests)
+    target_compile_definitions(${t} PRIVATE NOMINMAX _CRT_SECURE_NO_WARNINGS _CRT_NONSTDC_NO_WARNINGS)
+    target_include_directories(${t} PRIVATE "${CMAKE_CURRENT_BINARY_DIR}" "${SDK}/include"
+        "${SDK}/runtime/spu" "${SDK}/runtime/memory" "${SDK}/runtime/platform")
+    target_compile_options(${t} PRIVATE /clang:-msse4.2)
+endforeach()
+target_link_libraries(mcla_storage_tests PRIVATE mcla_storage_sdk user32)
+mcla_storage(mcla_storage_sdk mcla_storage_tests)
+add_test(NAME mcla.storage COMMAND mcla_storage_tests)

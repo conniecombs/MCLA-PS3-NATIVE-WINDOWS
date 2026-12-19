@@ -1,0 +1,50 @@
+{
+  "PARAM.SFO": [
+    1040,
+    "77f348b5f821ac35a232adb9a02d84b42eade611fb92fcef22152d8f575ccf46"
+  ],
+  "USRDIR/carchive_audio.rpf": [
+    1751482368,
+    "bfc6a965772dee71782c492fd181f3ebe0bc2f9b8bfb6167e0495a7c219c6046"
+  ],
+  "USRDIR/carchive_cache.rpf": [
+    2035187712,
+    "ac296d88aab5c1b272a479e8597447bf2a099d8dc6663004b039d6ebe848befe"
+  ],
+  "USRDIR/carchive_cache2.rpf": [
+    216825856,
+    "0ceccd040879838ed50497b4573524e83a76abcf0098c3f942f6438085363c5b"
+  ],
+  "USRDIR/carchive_music.rpf": [
+    692649984,
+    "5e59e1279cac6a9b9a8eb05dee5ca4af1c26d5e68dcd534e387d2fedf323fee6"
+  ],
+  "USRDIR/EBOOT.BIN": [
+    12461000,
+    "a9a2278bec1682a5bd8b1ec572625e5d5575a1086b7407ca62f5f0873be55d5e"
+  ],
+  "USRDIR/VIDEO/attract576_16x9.bik": [
+    76939400,
+    "981d9e495e6cc6b08a774f53aa365a351b84152be30b065e656debc142cbf52e"
+  ],
+  "USRDIR/VIDEO/attract576_4x3.bik": [
+    76931560,
+    "bc0e6686724b26d2977c3eb460ad8d7d4592837bce710b246fa9db6e896cf20a"
+  ],
+  "USRDIR/VIDEO/attract720.bik": [
+    76972344,
+    "fc533a470f2b126923094ea18381e06f62adc44d76adecf49148a483364b1be8"
+  ],
+  "USRDIR/VIDEO/intro576_16x9.bik": [
+    151031772,
+    "0b6a792095f0643388e7b37ed579b41131de07c38bf68ad57d04bc9eb6f8127e"
+  ],
+  "USRDIR/VIDEO/intro576_4x3.bik": [
+    151017712,
+    "24e1064d226107894a9d96199130bb5888adb4adf371a0faa3b8d8260db59d59"
+  ],
+  "USRDIR/VIDEO/intro720.bik": [
+    151243152,
+    "d503267705e7a860d01d90f68f3c4f22489fd07db95171c1796549863e2ee445"
+  ]
+}

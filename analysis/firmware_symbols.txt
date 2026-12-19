@@ -1,0 +1,29 @@
+# Additional public PS3 API identifiers. These are candidate *names* only.
+# inventory.py computes each NID with the SDK and accepts only an exact match.
+# This file carries no bindings, machine code, function bodies or game data.
+# Cross-check https://github.com/RPCS3/rpcs3/tree/master/rpcs3/Emu/Cell/Modules
+cellUsbdInterruptTransfer
+cellUsbdScanStaticDescriptor
+cellUsbdGetPrivateData
+cellUsbdSetPrivateData
+cellUsbdUnregisterExtraLdd
+cellUsbdRegisterExtraLdd2
+cellUsbdGetDeviceLocation
+cellVoiceSetPortAttr
+cellVoiceGetBitRate
+sceNpLookupSetTimeout
+sceNpManagerRequestTicket
+sceNpBasicGetFriendPresenceByNpId
+socketselect
+sys_net_set_resolver_configurations
+inet_pton
+gethostbyaddr
+cellPadLddRegisterController
+cellPadLddGetPortNo
+cellPadLddDataInsert
+cellPadLddUnregisterController
+cellSpursTaskGenerateLsPattern
+sys_mempool_try_allocate_block
+sys_mempool_free_block
+sys_mempool_destroy
+sys_mempool_create
