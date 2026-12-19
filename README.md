@@ -1,9 +1,14 @@
 # MCLA Native
 
-An experimental Windows 11 x64 static recompilation toolkit for the US PS3 Complete Edition of *Midnight Club: Los Angeles*, **BLUS30442 revision 01.06**. Graphics use Vulkan.
+MCLA Native is an independent static recompilation toolkit for the US PS3 Complete Edition of *Midnight Club: Los Angeles*, **BLUS30442 revision 01.06**. It targets Windows 11 x64 and renders with Vulkan.
 
 **v0.1.0-alpha.1 · Source only · Experimental**
-This unofficial toolkit requires a matching local disc dump and an existing `EBOOT.ELF` you are authorized to use. **Keep all builds private.**
+
+## Clean-room policy and static recompilation
+
+**This repository contains no Rockstar source code, and the build requires no access to it.** Our clean-room policy is to develop the Windows host and Vulkan integration independently, without consulting or copying Rockstar's proprietary source code. The [third-party notices](THIRD_PARTY.md) identify the libraries, tools and technical references we use.
+
+The game logic comes from your own copy of the game. You supply a disc dump and a matching `EBOOT.ELF` you are authorized to use. On your PC, the [static recompiler](tools/lift.py) translates the compiled PS3 instructions, and the [Windows build](cmake/Runtime.cmake) embeds the original ELF in `mcla.exe`. **Keep the executable and generated code private.**
 
 ## License
 
@@ -19,9 +24,9 @@ See [release notes](RELEASE_NOTES.md), [test results and limitations](STATUS.md)
 
 ## What stays private
 
-This repository contains build recipes, compatibility code, settings and tests. It uses numerically identified patch sites and hashes for one disc revision.
+This repository contains the toolkit, settings, tests, verification hashes and numeric patch locations for one disc revision. It excludes game binaries, assets, translated game code and console firmware.
 
-The work directory contains translated game code, executable bytes, dependency sources and logs. The installed executable includes game-specific code and the original ELF resource. Keep the entire installation, private work, captures, save files, caches and dumps out of public repositories and releases. No game data, console firmware, RPCS3 executable or compiled game program is distributed here.
+Keep your disc dump, work directory, installation, logs, captures, saves and caches out of public repositories, releases and issue reports.
 
 ## Build on Windows
 
