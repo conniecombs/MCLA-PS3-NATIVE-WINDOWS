@@ -1,0 +1,113 @@
+MCLA Native Noncommercial Source-Available License
+Version 1.0
+
+Copyright (c) 2026 the respective MCLA Native contributors.
+Each contributor retains the rights they hold in their contributions.
+
+1. Scope
+
+"Toolkit" means the original MCLA Native source code, build scripts,
+configuration, tests and documentation made available under this license,
+including changes shared under it. "Source" means the preferred form for
+making changes. "You" means the person or entity exercising these permissions.
+Each rights holder grants permissions only for the rights they control.
+
+The Toolkit excludes the game, game code and assets, firmware, keys, other
+third-party material and separately licensed components. Their owners retain
+their rights. See THIRD_PARTY.md for credits and separate terms, including
+the MIT license for material from ps3recomp. Nothing here changes those terms.
+
+2. Noncommercial permissions
+
+Subject to the conditions below, each rights holder grants you a worldwide,
+royalty-free, nonexclusive copyright license for the duration of their
+copyright, unless terminated under section 6. For noncommercial purposes
+only, you may
+
+  a. copy, study, test, modify and build the Toolkit, and run it privately,
+     including for personal use, education and research, and
+  b. share and publicly display the Toolkit in Source form, with or without
+     changes, including through forks and source contributions, under
+     section 3.
+
+"Noncommercial" means the activity is not primarily intended for or directed
+toward commercial advantage or monetary compensation. Selling or renting
+the Toolkit, charging for access or builds, integrating it into a commercial
+product or service, and using it to provide paid services are commercial
+uses even if the Toolkit itself is supplied free of charge. Merely using a
+commercial hosting platform for an otherwise qualifying activity does not
+make that activity commercial.
+
+Commercial use requires separate permission from the relevant rights
+holders. All rights not expressly granted are reserved. No patent or
+trademark license or right to claim sponsorship or endorsement is granted.
+
+3. Sharing Source and contributing changes
+
+If you share Source under this license, you must
+
+  a. provide it free of charge under this same license, without additional
+     restrictions on the permissions granted here,
+  b. include unchanged copies of LICENSE, NOTICE.md and THIRD_PARTY.md,
+     preserve existing attribution and rights notices, and keep any
+     additional third-party notices required for your changes,
+  c. clearly identify any changes you made and their dates, for example in
+     the commit history or a change log, and distinguish modified versions
+     from official project releases, and
+  d. include only material you are authorized to share. Exclude game
+     material, generated game code, compiled builds, access keys and
+     instructions or links for obtaining unauthorized copies.
+
+For a patch or pull request submitted to a repository that already contains
+the required notices, you may rely on those copies if the changes preserve
+them. Standalone distributions and forks must include the notices.
+
+Each recipient receives these permissions directly from the respective
+rights holders. You retain your rights in your changes. By intentionally
+submitting changes for inclusion in the Toolkit, you offer them under this
+license and confirm you have authority to do so, unless a separate written
+agreement with the project provides otherwise.
+
+4. Game inputs, private builds and access controls
+
+Use only inputs that you have the right to obtain, access, copy and process
+for your intended purpose. You must supply your own authorized inputs. This
+license grants no rights in any game or other third-party content.
+
+Keep Toolkit builds and generated game code private. Under this license,
+you may not distribute compiled Toolkit binaries, generated translations,
+game executables or assets used in a Toolkit build, or patches containing
+those materials. This includes mcla.exe, which embeds a copy of the game ELF.
+Do not use the Toolkit to circumvent access controls without authorization
+under applicable law or to facilitate copyright infringement.
+
+5. Independent rights
+
+Nothing here limits any rights you have independently under applicable law,
+including exceptions and limitations to copyright, or permissions granted
+separately, including under a hosting platform's terms. No representation
+is made that a particular use qualifies for an exemption.
+
+6. Termination
+
+Your permissions under this license terminate automatically if you breach
+its conditions. Stop exercising those permissions. For a first breach,
+permissions are automatically reinstated when you fully correct the breach
+within 30 days after you first learn of it. Otherwise, reinstatement requires
+written permission from the affected rights holders. Termination does not
+affect recipients who continue to comply. Sections 1, 5, 6 and 7 survive
+termination.
+
+7. Disclaimer of warranty and limitation of liability
+
+To the fullest extent allowed by applicable law, the Toolkit is provided
+"as is" without express or implied warranties, including merchantability,
+fitness for a particular purpose, title or noninfringement. You assume the
+risks of using it. Back up your data before testing.
+
+To the fullest extent allowed by applicable law, no rights holder or
+contributor is liable for any damages arising from this license or use of,
+or inability to use, the Toolkit, including loss of data, lost profits or
+interruption, under any theory of liability, even if advised of the
+possibility. This section does not exclude liability or limit rights where
+applicable law forbids doing so.

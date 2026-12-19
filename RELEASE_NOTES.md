@@ -4,10 +4,14 @@
 
 This unofficial toolkit builds a private Windows executable from locally supplied files for the US Complete Edition of *Midnight Club: Los Angeles*, PS3 **BLUS30442 revision 01.06**. The download contains source and documentation only. It excludes the game, assets, firmware, keys, translated game code and playable binaries.
 
+## License
+
+The original toolkit is released under the **MCLA Native Noncommercial Source-Available License 1.0**. It allows private noncommercial builds and free source forks under the same terms, with notices preserved and changes dated and identified. Commercial use requires separate permission. The license grants no rights to the game or permission to distribute compiled builds or translated game code. Separately licensed material retains its own terms.
+
 ## Getting started
 
 1. Download `MCLA-Native-v0.1.0-alpha.1-source.zip` and `SHA256SUMS.txt`. Compare the ZIP's SHA-256 with the entry of the same name using `Get-FileHash .\MCLA-Native-v0.1.0-alpha.1-source.zip -Algorithm SHA256` in PowerShell.
-2. Extract the whole archive. Review `NOTICE.md`, `THIRD_PARTY.md` and the prerequisites in `README.md`. No general license has been selected for the project's original source. Only proceed with the necessary permissions.
+2. Extract the whole archive. Read `LICENSE`, `NOTICE.md`, `THIRD_PARTY.md` and the prerequisites in `README.md`.
 3. Run `Build.cmd` with your authorized disc dump and matching existing `EBOOT.ELF`. The builder downloads pinned development dependencies. It provides no game downloads or access-control conversion. Keep the entire output private, including `mcla.exe`, which embeds the original ELF.
 4. Back up your saves. Start at 1280 × 720 with stock 30 FPS timing. Press Enter to start and F1 for controls.
 

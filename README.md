@@ -3,7 +3,13 @@
 An experimental Windows 11 x64 static recompilation toolkit for the US PS3 Complete Edition of *Midnight Club: Los Angeles*, **BLUS30442 revision 01.06**. Graphics use Vulkan.
 
 **v0.1.0-alpha.1 · Source only · Experimental**
-This is an unofficial compatibility toolkit for developers. You must supply a matching local disc dump and an existing `EBOOT.ELF` you are authorized to use. **Keep all builds private.** Read the [rights notice](NOTICE.md) and [third-party credits](THIRD_PARTY.md) before use. No general license has been selected for this project's original code.
+This unofficial toolkit requires a matching local disc dump and an existing `EBOOT.ELF` you are authorized to use. **Keep all builds private.**
+
+## License
+
+The [MCLA Native Noncommercial Source-Available License 1.0](LICENSE) covers the original toolkit. You may study, modify and build it privately for noncommercial purposes. You may also share free source forks under the same terms. Preserve the license and notices, identify your changes and date them. Commercial use requires separate permission from the relevant rights holders.
+
+The license grants no rights to game content. Never distribute `mcla.exe` or generated game code under this license. See the [rights notice](NOTICE.md) and [separate third-party terms](THIRD_PARTY.md).
 
 ## What works
 
